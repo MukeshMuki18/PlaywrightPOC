@@ -1,7 +1,7 @@
-package org.example.Tests;
+package Tests;
 
-import org.example.Base.BaseClass;
-import org.example.Pages.LoginPage;
+import Base.BaseClass;
+import Pages.LoginPage;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
@@ -13,5 +13,6 @@ public class LoginTest extends BaseClass {
         loginpage.navigate();
         loginpage.login("standard_user", "secret_sauce");
         Assert.assertTrue(page.url().contains("inventory"));
+
     }
 }
